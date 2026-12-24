@@ -351,6 +351,21 @@ body[data-house="juno"] .tlabel{font-family:var(--serif); letter-spacing:.08em}
 .res-note{margin:10px 2px 0; font-size:12px; color:var(--sub); line-height:1.5}
 .res-disclaim{margin:8px 2px 0; font-size:11px; color:var(--sub); opacity:.85}
 
+/* ───────── v4.1: 결과 하단 글로벌 3단 가격표 미리보기(비활성 시안) ───────── */
+.priceprev{margin-top:14px; padding:12px 12px 11px; border-radius:14px; border:1px dashed var(--line); background:rgba(0,0,0,.2)}
+.pp-head{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap}
+.pp-title{margin:0; font-size:13.5px; font-weight:800; color:var(--ink); letter-spacing:.01em}
+.pp-tag{font-size:10.5px; font-weight:700; color:var(--accent2); border:1px solid var(--line); border-radius:999px; padding:1px 8px; white-space:nowrap}
+.pp-note{margin:5px 0 9px; font-size:11.5px; line-height:1.5; color:var(--sub); word-break:keep-all}
+.pp-tiers{display:flex; flex-direction:column; gap:7px}
+.pp-tier{border:1px solid var(--line); border-radius:11px; padding:9px 10px; background:linear-gradient(180deg, var(--card), var(--card2))}
+.pp-top{display:flex; align-items:baseline; gap:7px; flex-wrap:wrap}
+.pp-name{font-family:var(--mono); font-size:11px; letter-spacing:.09em; color:var(--accent)}
+.pp-price{font-size:18px; font-weight:800; color:var(--ink)}
+.pp-desc{margin:3px 0 8px; font-size:12px; line-height:1.5; color:var(--sub); word-break:keep-all}
+.pp-btn{width:100%; min-height:38px; border-radius:9px; border:1px dashed var(--line); background:rgba(255,255,255,.03); color:var(--sub); font-size:12.5px; font-weight:700; cursor:not-allowed}
+.pp-foot{margin:8px 0 0; font-size:10.5px; line-height:1.5; color:var(--sub); opacity:.85; word-break:keep-all}
+
 /* 만세력 미니 배지 */
 .msbar{margin:0 0 10px; padding:9px 11px; border-radius:12px; border:1px solid var(--line); background:rgba(0,0,0,.24); display:flex; flex-direction:column; gap:3px}
 .msbar-main{margin:0; display:flex; align-items:center; flex-wrap:wrap; gap:4px 7px; font-size:14px; font-weight:800; line-height:1.45; color:var(--ink)}
@@ -482,6 +497,7 @@ body[data-house="cheori"] .foot-title{font-family:var(--mono); font-weight:400; 
 .tz-sel select{height:46px; font-size:14px; font-weight:600}
 .tz-hint{margin:7px 2px 0; font-size:11.5px; line-height:1.5; color:var(--accent2); word-break:keep-all}
 .msbar-tz{margin:2px 0 0; font-size:11.5px; line-height:1.55; color:var(--accent2); word-break:break-word}
+.msbar-solar{margin:1px 0 0; font-size:11px; line-height:1.5; color:var(--sub); opacity:.92; word-break:keep-all}
 body[data-lang="en"] .entry-title .main{font-size:25px; letter-spacing:-0.02em}
 body[data-lang="en"] .entry-title .yr{letter-spacing:.26em}
 body[data-lang="en"] .ecname{font-size:20px}
@@ -693,6 +709,31 @@ body[data-lang="en"] .tab{font-size:13px}
     </article>
     <p class="res-note" data-i18n="res_note">원국은 타고난 그릇, 2027년의 운은 그 위에 얹히는 날씨 같아요. 날씨는 바뀌어도 그릇은 그대로예요.</p>
     <button type="button" class="own-btn" disabled aria-disabled="true"><span class="own-main" data-i18n="own_juno_main">내가 뽑은 타로 3장 소장하기</span><span class="own-sub" data-i18n="own_sub">준비 중 · 1,900~3,900원</span></button>
+    <div class="priceprev">
+      <div class="pp-head">
+        <h4 class="pp-title" data-i18n="pp_title">글로벌 기준 미리보기</h4>
+        <span class="pp-tag" data-i18n="pp_tag">비활성 시안 · 3단 가격표</span>
+      </div>
+      <p class="pp-note" data-i18n="pp_note">해외(영어권) 기준 $ 가격표 시안이에요. 국내 가격 안내와 별도이며, 결제는 아직 열리지 않았어요.</p>
+      <div class="pp-tiers">
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">STANDARD</span><span class="pp-price">$3.99</span></div>
+          <p class="pp-desc" data-i18n="pp_std_desc">기본 리포트 (Basic 2027 Reading)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">PLUS</span><span class="pp-price">$4.99</span></div>
+          <p class="pp-desc" data-i18n="pp_plus_desc">기본 리포트 + 1장 선택 포함 (다른 카드 추가 시 1장당 +$1 · 선택 사항)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">DELUXE</span><span class="pp-price">$7.99</span></div>
+          <p class="pp-desc" data-i18n="pp_dlx_desc_juno">3인3색 심층 리포트 + 대표 배경화면 3장 전부 무료 포함 (DELUXE 전용)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+      </div>
+      <p class="pp-foot" data-i18n="pp_foot">각 점집 대표 배경화면 3장 세트 기준 · 미노·처리 점집도 같은 3장 세트로 적용해요.</p>
+    </div>
     <p class="res-disclaim" data-i18n="res_disclaim">만세력 연동 완료(시안) · 외부 전문 검수 진행 중 · 참고용</p>
   </section>
 
@@ -708,6 +749,31 @@ body[data-lang="en"] .tab{font-size:13px}
       <p class="opnote" id="mNote"></p>
     </div>
     <button type="button" class="own-btn" disabled aria-disabled="true"><span class="own-main" data-i18n="own_mino_main">내 이름 오행 카드 소장하기</span><span class="own-sub" data-i18n="own_sub">준비 중 · 1,900~3,900원</span></button>
+    <div class="priceprev">
+      <div class="pp-head">
+        <h4 class="pp-title" data-i18n="pp_title">글로벌 기준 미리보기</h4>
+        <span class="pp-tag" data-i18n="pp_tag">비활성 시안 · 3단 가격표</span>
+      </div>
+      <p class="pp-note" data-i18n="pp_note">해외(영어권) 기준 $ 가격표 시안이에요. 국내 가격 안내와 별도이며, 결제는 아직 열리지 않았어요.</p>
+      <div class="pp-tiers">
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">STANDARD</span><span class="pp-price">$3.99</span></div>
+          <p class="pp-desc" data-i18n="pp_std_desc">기본 리포트 (Basic 2027 Reading)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">PLUS</span><span class="pp-price">$4.99</span></div>
+          <p class="pp-desc" data-i18n="pp_plus_desc">기본 리포트 + 1장 선택 포함 (다른 카드 추가 시 1장당 +$1 · 선택 사항)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">DELUXE</span><span class="pp-price">$7.99</span></div>
+          <p class="pp-desc" data-i18n="pp_dlx_desc_wall">3인3색 심층 리포트 + 대표 배경화면 3장 전부 무료 포함 (DELUXE 전용)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+      </div>
+      <p class="pp-foot" data-i18n="pp_foot">각 점집 대표 배경화면 3장 세트 기준 · 미노·처리 점집도 같은 3장 세트로 적용해요.</p>
+    </div>
     <p class="res-disclaim" data-i18n="res_disclaim">만세력 연동 완료(시안) · 외부 전문 검수 진행 중 · 참고용</p>
   </section>
 
@@ -732,6 +798,31 @@ body[data-lang="en"] .tab{font-size:13px}
       <p class="rep-type" id="cTypeNote"></p>
     </div>
     <button type="button" class="own-btn" disabled aria-disabled="true"><span class="own-main" data-i18n="own_cheori_main">내 성향×오행 프로필 카드 소장하기</span><span class="own-sub" data-i18n="own_sub">준비 중 · 1,900~3,900원</span></button>
+    <div class="priceprev">
+      <div class="pp-head">
+        <h4 class="pp-title" data-i18n="pp_title">글로벌 기준 미리보기</h4>
+        <span class="pp-tag" data-i18n="pp_tag">비활성 시안 · 3단 가격표</span>
+      </div>
+      <p class="pp-note" data-i18n="pp_note">해외(영어권) 기준 $ 가격표 시안이에요. 국내 가격 안내와 별도이며, 결제는 아직 열리지 않았어요.</p>
+      <div class="pp-tiers">
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">STANDARD</span><span class="pp-price">$3.99</span></div>
+          <p class="pp-desc" data-i18n="pp_std_desc">기본 리포트 (Basic 2027 Reading)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">PLUS</span><span class="pp-price">$4.99</span></div>
+          <p class="pp-desc" data-i18n="pp_plus_desc">기본 리포트 + 1장 선택 포함 (다른 카드 추가 시 1장당 +$1 · 선택 사항)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+        <div class="pp-tier">
+          <div class="pp-top"><span class="pp-name">DELUXE</span><span class="pp-price">$7.99</span></div>
+          <p class="pp-desc" data-i18n="pp_dlx_desc_wall">3인3색 심층 리포트 + 대표 배경화면 3장 전부 무료 포함 (DELUXE 전용)</p>
+          <button type="button" class="pp-btn" disabled aria-disabled="true" data-i18n="pp_btn">준비 중</button>
+        </div>
+      </div>
+      <p class="pp-foot" data-i18n="pp_foot">각 점집 대표 배경화면 3장 세트 기준 · 미노·처리 점집도 같은 3장 세트로 적용해요.</p>
+    </div>
     <p class="res-disclaim" data-i18n="res_disclaim">만세력 연동 완료(시안) · 외부 전문 검수 진행 중 · 참고용</p>
   </section>
 </main>
@@ -883,7 +974,18 @@ var I18N_EN = {
   legal1: 'This screen is a preview draft. The chart (year, month, day and hour pillars) is calculated on this device by the K-Four Pillars engine (ssaju); the reading is for fun and reflection while external expert review is in progress.',
   legal2: 'Four Pillars, tarot, name-energy and personality readings are reference material for self-reflection, not medical, legal, investment or financial advice.',
   legal3: 'Your birth date, time and name are never sent to or stored on a server; everything is processed only on this device (browser).',
-  copy: '© 2027 Three-Voice Fortune House · Includes AI images & AI-assisted report'
+  copy: '© 2027 Three-Voice Fortune House · Includes AI images & AI-assisted report',
+
+  /* v4.1: result-bottom global 3-tier pricing preview (inactive prototype) */
+  pp_title: 'Global Pricing Preview',
+  pp_tag: 'Inactive preview · 3-tier',
+  pp_note: 'Preview of the global (English-market) USD pricing. Separate from the domestic KR pricing — checkout is not open yet.',
+  pp_std_desc: 'Basic 2027 Reading',
+  pp_plus_desc: 'Basic reading + Pick 1 included (+$1 each for extra cards — optional)',
+  pp_dlx_desc_juno: 'Three-voice in-depth report + All 3 Tarot Wallpapers Included (DELUXE Only)',
+  pp_dlx_desc_wall: 'Three-voice in-depth report + All 3 Wallpapers Included (DELUXE Only)',
+  pp_btn: 'Coming soon',
+  pp_foot: 'Based on each house’s 3 representative wallpaper cards — Mino and Cheori apply the same 3-card set.'
 };
 
 /* Houses (kicker / title / spec / sign) */
@@ -1437,6 +1539,9 @@ function tzLineHtml(ti){
   else s = '현지 ' + src + ' ' + z.cityKo + ' → ' + kst + ' KST' + (ti.dst ? ' (서머타임 적용)' : '');
   return '<p class="msbar-tz">' + esc(s) + '</p>';
 }
+function solarNoteHtml(){
+  return '<p class="msbar-solar">' + esc(tx('표준 시간대 기준 KST 자동 환산 (현지 경도·진태양시 보정 미적용)', 'Converted via standard time zone to KST (no local solar-time longitude offset).')) + '</p>';
+}
 function msBadgeHtml(ms){
   if (!ms.ok) return '<p class="msbar-main">⚠ ' + esc(ms.error) + '</p>';
   var h = ms.han;
@@ -1449,7 +1554,7 @@ function msBadgeHtml(ms){
     var lunarEn = ms.lunar ? 'Lunar ' + ms.lunar.year + '.' + pad2(ms.lunar.month) + '.' + pad2(ms.lunar.day) + (ms.lunar.isLeapMonth ? ' (leap)' : '') : '';
     var elsEn = 'Five Elements (' + ms.total + ' chars): ' + ELKEYS.map(function(e){ return elName(e) + ' ' + ms.counts[e]; }).join(' · ');
     var subEn = '<p class="msbar-sub">' + esc(enParts.join(' · ')) + '<br>' + esc(solarEn + (lunarEn ? ' · ' + lunarEn : '') + ' · ' + elsEn) + '</p>';
-    return mainEn + subEn + (ms.tzInfo ? tzLineHtml(ms.tzInfo) : '');
+    return mainEn + subEn + (ms.tzInfo ? tzLineHtml(ms.tzInfo) : '') + solarNoteHtml();
   }
   var main = '<p class="msbar-main"><span class="msbar-tag">만세력</span><span class="msbar-han">' +
     esc(h.year) + '년 · ' + esc(h.month) + '월 · ' + esc(h.day) + '일 · ' +
@@ -1461,7 +1566,7 @@ function msBadgeHtml(ms){
   var lunarStr = ms.lunar ? '음력 ' + ms.lunar.year + '.' + pad2(ms.lunar.month) + '.' + pad2(ms.lunar.day) + (ms.lunar.isLeapMonth ? '(윤달)' : '') : '';
   var countStr = ms.total + '글자 기준 · 목' + ms.counts['목'] + ' 화' + ms.counts['화'] + ' 토' + ms.counts['토'] + ' 금' + ms.counts['금'] + ' 수' + ms.counts['수'];
   var sub = '<p class="msbar-sub">' + esc(koParts.join(' · ')) + '<br>' + esc(solarStr + (lunarStr ? ' · ' + lunarStr : '') + ' · ' + countStr) + '</p>';
-  return main + sub + (ms.tzInfo ? tzLineHtml(ms.tzInfo) : '');
+  return main + sub + (ms.tzInfo ? tzLineHtml(ms.tzInfo) : '') + solarNoteHtml();
 }
 function renderMsBar(id, ms){
   var el = $(id);
