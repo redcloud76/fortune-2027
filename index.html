@@ -496,7 +496,8 @@ body[data-house="cheori"] .foot-title{font-family:var(--mono); font-weight:400; 
 
 /* ───────── v4: KR|EN 토글 · IANA 시간대 ───────── */
 .topwrap{position:sticky; top:0; z-index:30; margin:0 -14px; padding:6px 14px 0; background:linear-gradient(180deg, var(--bg) 86%, rgba(0,0,0,0))}
-.langbar{display:flex; justify-content:flex-end}
+.langbar{display:flex; justify-content:flex-end; align-items:center; gap:8px}
+.langlabel{font-size:11.5px; font-weight:700; letter-spacing:.06em; line-height:1; color:var(--sub); white-space:nowrap; flex:0 0 auto}
 .langbtn{min-width:48px; min-height:40px; padding:0 12px; border:1px solid var(--line); background:var(--chip); color:var(--sub); font-size:12.5px; font-weight:800; letter-spacing:.04em; cursor:pointer; font-family:inherit}
 .langbtn:first-child{border-radius:999px 0 0 999px}
 .langbtn:last-child{border-radius:0 999px 999px 0}
@@ -576,6 +577,7 @@ body.charm-lock{overflow:hidden}
 <!-- ═════════ v4: 상단 언어 토글(입구·점집 공통) + 점집 탭 ═════════ -->
 <div class="topwrap" id="topWrap">
   <div class="langbar" id="langBar" role="group" aria-label="Language / 언어">
+    <span class="langlabel">Language</span>
     <button type="button" class="langbtn" data-lang="ko" aria-pressed="true">KR</button>
     <button type="button" class="langbtn" data-lang="en" aria-pressed="false">EN</button>
   </div>
